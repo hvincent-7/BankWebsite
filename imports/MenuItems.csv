@@ -11,39 +11,38 @@ Smash Burger,"Two smashed beef patties, lettuce, tomato, red onion, mature chees
 Chocolate Brownie,Served with vanilla ice cream,,two-course,Desserts,1
 Sticky Toffee Pudding,Served with custard or vanilla ice cream,,two-course,Desserts,2
 Ice Cream,"Choice of vanilla, chocolate or strawberry",,two-course,Desserts,3
-Mussels,In Thai curry or garlic and white wine cream (GF),£9,tapas,Tapas,1
-Gambas Pil Pil,"Baby prawns cooked in garlic, paprika and chilli oil (GF)",£9,tapas,Tapas,2
-Cod Fish Goujons,"Deep fried cod goujons, served with tartare sauce",£8,tapas,Tapas,3
-Beef Meatballs,Served in a spicy tomato and herb sauce (GF),£9,tapas,Tapas,4
-Garlic Mushrooms,"In a creamy, white wine sauce (V)(GF)",£8,tapas,Tapas,5
-Patatas Bravas,Deep fried potatoes with spicy tomato and herb sauce (VG)(GF),£8,tapas,Tapas,6
-Honey Garlic Chicken,Topped with spring onion and sesame seeds,£8,tapas,Tapas,7
-Halloumi Fries,"Topped with spring onions, served with sweet chilli sauce (V)(GF)",£8,tapas,Tapas,8
-Chicken Wings,Teriyaki marinade with sesame seeds or salt and chilli,£8,tapas,Tapas,9
-Spicy Hummus,"Made from chickpeas, tahini (sesame paste), cumin, olive oil, lemon juice & garlic, served with bread (VG)",£7,tapas,Tapas,10
-Spring Rolls & Onion Bhaji,Served with sweet chilli sauce & mint yoghurt (V),£7,tapas,Tapas,11
-Salt & Chilli Squid,"Lightly battered calamari, tossed in salt & chilli flakes, served with garlic mayo",£8,tapas,Tapas,12
-Cheese Nachos,"Served with sour cream, salsa, guacamole and jalapeno (V)",£7,tapas,Tapas,13
-Extra Bread,,£2,tapas,Sides,1
-Garlic Bread Slices,(V),£5,tapas,Sides,2
-Garlic Bread Cheese Slices,(V),£6.50,tapas,Sides,3
-Fries/Chips,(VG),£4.50,tapas,Sides,4
-Sweet Potato Fries,(V),£5,tapas,Sides,5
-Mixed Salad,(VG)(GF),£4.50,tapas,Sides,6
-Salt & Pepper Fries,(VG),£5,tapas,Sides,7
-Chicken Katsu,"Crispy breaded chicken served with Japanese-style curry sauce, steamed rice and garnish",£14,mains,Mains,1
-Thai Green Chicken/Prawn Curry,"Aromatic green curry infused with lemongrass and kaffir lime, creamy coconut milk, served with steamed rice (GF)",£16,mains,Mains,2
-Thai Green Vegetable Curry,"Aromatic green curry infused with lemongrass and kaffir lime, creamy coconut milk, served with steamed rice (V)(VG)",£14,mains,Mains,3
-Chicken Burger,"Buttermilk chicken breast, hash brown, lettuce, tomato, mature cheese, red onion, garlic mayo and burger sauce, served with fries",£14,mains,Mains,4
-Smash Burger,"Two smashed beef patties, lettuce, tomato, red onion, mature cheese, burger sauce and homemade coleslaw, served with fries",£14,mains,Mains,5
-Homemade Lasagne,"Oven baked with beef mince, topped with mozzarella cheese and napoli sauce, served with chunky chips and salad garnish",£13,mains,Mains,6
-Halloumi Burger,"Crispy halloumi, tomato, lettuce and sweet chilli sauce, served with sweet potato fries (V)",£11,mains,Mains,7
-Hand Battered Cod,"Served with chunky chips, mushy peas and tartare sauce",£14,mains,Mains,8
-Grilled Honey Garlic Chicken Wrap,"Toasted wrap filled with grilled honey garlic chicken, lettuce, tomato, red onion, mozzarella cheese and mayonnaise, served with fries",£12,mains,Mains,9
-Fish Goujon Wrap,"Toasted wrap filled with crispy fish goujons, lettuce, cucumber and tartare sauce, served with fries",£12,mains,Mains,10
-Sticky Toffee Pudding,,£6,mains,Desserts,1
-Triple Chocolate Brownie,,£6,mains,Desserts,2
-Ice Cream,"Choice of vanilla, chocolate or strawberry",£5,mains,Desserts,3
+Mussels,"Choose Thai green curry, or garlic and white wine cream (AGF)",£9,tapas,Tapas,1
+Gambas Pil Pil,"Baby prawns in garlic, paprika and chilli oil (AGF)",£9,tapas,Tapas,2
+Beef Meatballs,In a spicy tomato and herb sauce (AGF),£9,tapas,Tapas,3
+Honey Garlic Chicken,Topped with spring onion and sesame seeds,£8,tapas,Tapas,4
+Chicken Wings,"Choose teriyaki and sesame, or salt and chilli",£8,tapas,Tapas,5
+Cod Fish Goujons,"Deep-fried, served with tartare sauce",£8,tapas,Tapas,6
+Spring Rolls & Onion Bhajis,Sweet chilli sauce and mint yoghurt (V),£7,tapas,Tapas,7
+Halloumi Fries,With spring onions and sweet chilli sauce (V)(AGF),£8,tapas,Tapas,8
+Garlic Mushrooms,In a creamy white wine sauce (V)(AGF),£8,tapas,Tapas,9
+Patatas Bravas,"Deep-fried potatoes, spicy tomato and herb sauce (VG)(AGF)",£8,tapas,Tapas,10
+Cheese Nachos,"Mozzarella cheese, sour cream, salsa, guacamole and jalapeño (V)",£7,tapas,Tapas,11
+Spicy Hummus,"Tahini, cumin, olive oil, lemon and garlic, with bread (VG)",£7,tapas,Tapas,12
+Salt & Chilli Squid,Lightly battered calamari with garlic mayo,£8,tapas,Tapas,13
+Fries,(VG),£4,tapas,Sides,1
+Chunky Chips,(VG),£5,tapas,Sides,2
+Sweet Potato Fries,(V),£5,tapas,Sides,3
+Salt & Pepper Fries,(VG),£5,tapas,Sides,4
+Garlic Bread,(V),£5,tapas,Sides,5
+Garlic Bread with Cheese,(V),£6,tapas,Sides,6
+Extra Bread,(V),£2,tapas,Sides,7
+Onion Rings,(V),£4,tapas,Sides,8
+Honey Garlic Chicken Flatbread,"Crispy chicken cooked in honey and garlic with tomato, red onion, mozzarella, mayonnaise and salad. Lightly toasted, served with fries",£13,mains,Mains,1
+Chicken Katsu,Crispy breaded chicken in a rich Japanese-style curry sauce with vegetables and steamed rice,£14,mains,Mains,2
+Lasagne,"Beef mince, mozzarella, Napoli sauce, chunky chips and salad",£14,mains,Mains,3
+Chicken Burger,"Buttermilk chicken, hash brown, mature cheese, salad, garlic mayo, fries and onion rings",£14,mains,Mains,4
+Smash Burger,"Two smashed patties, mature cheese, salad, burger sauce, slaw, fries and onion rings",£15,mains,Mains,5
+Halloumi Burger,"Crispy halloumi, sweet chilli sauce and sweet potato fries (V)",£13,mains,Mains,6
+Fish and Chips,"Hand-battered cod with chunky chips, mushy peas and tartare sauce",£14,mains,Mains,7
+Thai Green Curry,"Lemongrass, kaffir lime, coconut milk and celery, with steamed rice. Add chicken or prawn £16 (VG)(AGF)",£14,mains,Mains,8
+Sticky Toffee Pudding,"Warm, with toffee sauce. Choose cream, custard or ice cream",£7,mains,Desserts,1
+Triple Chocolate Brownie,Served warm with vanilla ice cream,£6,mains,Desserts,2
+Ice Cream,Ask your server for today's flavours,£5,mains,Desserts,3
 Glass of Prosecco,Unlimited refills,,brunch,Unlimited Drinks,1
 Selected Cocktails,Choose from our brunch cocktail menu,,brunch,Unlimited Drinks,2
 Pint of Coors or Cider,Unlimited refills,,brunch,Unlimited Drinks,3

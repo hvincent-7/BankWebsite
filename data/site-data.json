@@ -455,33 +455,18 @@
               "items": [
                 {
                   "name": "Mussels",
-                  "desc": "In Thai curry or garlic and white wine cream (GF)",
+                  "desc": "Choose Thai green curry, or garlic and white wine cream (AGF)",
                   "price": "£9"
                 },
                 {
                   "name": "Gambas Pil Pil",
-                  "desc": "Baby prawns cooked in garlic, paprika and chilli oil (GF)",
+                  "desc": "Baby prawns in garlic, paprika and chilli oil (AGF)",
                   "price": "£9"
-                },
-                {
-                  "name": "Cod Fish Goujons",
-                  "desc": "Deep fried cod goujons, served with tartare sauce",
-                  "price": "£8"
                 },
                 {
                   "name": "Beef Meatballs",
-                  "desc": "Served in a spicy tomato and herb sauce (GF)",
+                  "desc": "In a spicy tomato and herb sauce (AGF)",
                   "price": "£9"
-                },
-                {
-                  "name": "Garlic Mushrooms",
-                  "desc": "In a creamy, white wine sauce (V)(GF)",
-                  "price": "£8"
-                },
-                {
-                  "name": "Patatas Bravas",
-                  "desc": "Deep fried potatoes with spicy tomato and herb sauce (VG)(GF)",
-                  "price": "£8"
                 },
                 {
                   "name": "Honey Garlic Chicken",
@@ -489,34 +474,49 @@
                   "price": "£8"
                 },
                 {
-                  "name": "Halloumi Fries",
-                  "desc": "Topped with spring onions, served with sweet chilli sauce (V)(GF)",
-                  "price": "£8"
-                },
-                {
                   "name": "Chicken Wings",
-                  "desc": "Teriyaki marinade with sesame seeds or salt and chilli",
+                  "desc": "Choose teriyaki and sesame, or salt and chilli",
                   "price": "£8"
                 },
                 {
-                  "name": "Spicy Hummus",
-                  "desc": "Made from chickpeas, tahini (sesame paste), cumin, olive oil, lemon juice & garlic, served with bread (VG)",
+                  "name": "Cod Fish Goujons",
+                  "desc": "Deep-fried, served with tartare sauce",
+                  "price": "£8"
+                },
+                {
+                  "name": "Spring Rolls & Onion Bhajis",
+                  "desc": "Sweet chilli sauce and mint yoghurt (V)",
                   "price": "£7"
                 },
                 {
-                  "name": "Spring Rolls & Onion Bhaji",
-                  "desc": "Served with sweet chilli sauce & mint yoghurt (V)",
-                  "price": "£7"
+                  "name": "Halloumi Fries",
+                  "desc": "With spring onions and sweet chilli sauce (V)(AGF)",
+                  "price": "£8"
                 },
                 {
-                  "name": "Salt & Chilli Squid",
-                  "desc": "Lightly battered calamari, tossed in salt & chilli flakes, served with garlic mayo",
+                  "name": "Garlic Mushrooms",
+                  "desc": "In a creamy white wine sauce (V)(AGF)",
+                  "price": "£8"
+                },
+                {
+                  "name": "Patatas Bravas",
+                  "desc": "Deep-fried potatoes, spicy tomato and herb sauce (VG)(AGF)",
                   "price": "£8"
                 },
                 {
                   "name": "Cheese Nachos",
-                  "desc": "Served with sour cream, salsa, guacamole and jalapeno (V)",
+                  "desc": "Mozzarella cheese, sour cream, salsa, guacamole and jalapeño (V)",
                   "price": "£7"
+                },
+                {
+                  "name": "Spicy Hummus",
+                  "desc": "Tahini, cumin, olive oil, lemon and garlic, with bread (VG)",
+                  "price": "£7"
+                },
+                {
+                  "name": "Salt & Chilli Squid",
+                  "desc": "Lightly battered calamari with garlic mayo",
+                  "price": "£8"
                 }
               ]
             }
@@ -528,24 +528,14 @@
               "title": "Sides",
               "items": [
                 {
-                  "name": "Extra Bread",
-                  "desc": "",
-                  "price": "£2"
-                },
-                {
-                  "name": "Garlic Bread Slices",
-                  "desc": "(V)",
-                  "price": "£5"
-                },
-                {
-                  "name": "Garlic Bread Cheese Slices",
-                  "desc": "(V)",
-                  "price": "£6.50"
-                },
-                {
-                  "name": "Fries/Chips",
+                  "name": "Fries",
                   "desc": "(VG)",
-                  "price": "£4.50"
+                  "price": "£4"
+                },
+                {
+                  "name": "Chunky Chips",
+                  "desc": "(VG)",
+                  "price": "£5"
                 },
                 {
                   "name": "Sweet Potato Fries",
@@ -553,21 +543,36 @@
                   "price": "£5"
                 },
                 {
-                  "name": "Mixed Salad",
-                  "desc": "(VG)(GF)",
-                  "price": "£4.50"
-                },
-                {
                   "name": "Salt & Pepper Fries",
                   "desc": "(VG)",
                   "price": "£5"
+                },
+                {
+                  "name": "Garlic Bread",
+                  "desc": "(V)",
+                  "price": "£5"
+                },
+                {
+                  "name": "Garlic Bread with Cheese",
+                  "desc": "(V)",
+                  "price": "£6"
+                },
+                {
+                  "name": "Extra Bread",
+                  "desc": "(V)",
+                  "price": "£2"
+                },
+                {
+                  "name": "Onion Rings",
+                  "desc": "(V)",
+                  "price": "£4"
                 }
               ]
             }
           ]
         }
       ],
-      "note": "Choose any 3 for £18 or 5 for £25"
+      "note": "Any three for £18 or any five for £25"
     },
     {
       "id": "mains",
@@ -579,54 +584,44 @@
               "title": "Mains",
               "items": [
                 {
+                  "name": "Honey Garlic Chicken Flatbread",
+                  "desc": "Crispy chicken cooked in honey and garlic with tomato, red onion, mozzarella, mayonnaise and salad. Lightly toasted, served with fries",
+                  "price": "£13"
+                },
+                {
                   "name": "Chicken Katsu",
-                  "desc": "Crispy breaded chicken served with Japanese-style curry sauce, steamed rice and garnish",
+                  "desc": "Crispy breaded chicken in a rich Japanese-style curry sauce with vegetables and steamed rice",
                   "price": "£14"
                 },
                 {
-                  "name": "Thai Green Chicken/Prawn Curry",
-                  "desc": "Aromatic green curry infused with lemongrass and kaffir lime, creamy coconut milk, served with steamed rice (GF)",
-                  "price": "£16"
-                },
-                {
-                  "name": "Thai Green Vegetable Curry",
-                  "desc": "Aromatic green curry infused with lemongrass and kaffir lime, creamy coconut milk, served with steamed rice (V)(VG)",
+                  "name": "Lasagne",
+                  "desc": "Beef mince, mozzarella, Napoli sauce, chunky chips and salad",
                   "price": "£14"
                 },
                 {
                   "name": "Chicken Burger",
-                  "desc": "Buttermilk chicken breast, hash brown, lettuce, tomato, mature cheese, red onion, garlic mayo and burger sauce, served with fries",
+                  "desc": "Buttermilk chicken, hash brown, mature cheese, salad, garlic mayo, fries and onion rings",
                   "price": "£14"
                 },
                 {
                   "name": "Smash Burger",
-                  "desc": "Two smashed beef patties, lettuce, tomato, red onion, mature cheese, burger sauce and homemade coleslaw, served with fries",
-                  "price": "£14"
-                },
-                {
-                  "name": "Homemade Lasagne",
-                  "desc": "Oven baked with beef mince, topped with mozzarella cheese and napoli sauce, served with chunky chips and salad garnish",
-                  "price": "£13"
+                  "desc": "Two smashed patties, mature cheese, salad, burger sauce, slaw, fries and onion rings",
+                  "price": "£15"
                 },
                 {
                   "name": "Halloumi Burger",
-                  "desc": "Crispy halloumi, tomato, lettuce and sweet chilli sauce, served with sweet potato fries (V)",
-                  "price": "£11"
+                  "desc": "Crispy halloumi, sweet chilli sauce and sweet potato fries (V)",
+                  "price": "£13"
                 },
                 {
-                  "name": "Hand Battered Cod",
-                  "desc": "Served with chunky chips, mushy peas and tartare sauce",
+                  "name": "Fish and Chips",
+                  "desc": "Hand-battered cod with chunky chips, mushy peas and tartare sauce",
                   "price": "£14"
                 },
                 {
-                  "name": "Grilled Honey Garlic Chicken Wrap",
-                  "desc": "Toasted wrap filled with grilled honey garlic chicken, lettuce, tomato, red onion, mozzarella cheese and mayonnaise, served with fries",
-                  "price": "£12"
-                },
-                {
-                  "name": "Fish Goujon Wrap",
-                  "desc": "Toasted wrap filled with crispy fish goujons, lettuce, cucumber and tartare sauce, served with fries",
-                  "price": "£12"
+                  "name": "Thai Green Curry",
+                  "desc": "Lemongrass, kaffir lime, coconut milk and celery, with steamed rice. Add chicken or prawn £16 (VG)(AGF)",
+                  "price": "£14"
                 }
               ]
             }
@@ -639,17 +634,17 @@
               "items": [
                 {
                   "name": "Sticky Toffee Pudding",
-                  "desc": "",
-                  "price": "£6"
+                  "desc": "Warm, with toffee sauce. Choose cream, custard or ice cream",
+                  "price": "£7"
                 },
                 {
                   "name": "Triple Chocolate Brownie",
-                  "desc": "",
+                  "desc": "Served warm with vanilla ice cream",
                   "price": "£6"
                 },
                 {
                   "name": "Ice Cream",
-                  "desc": "Choice of vanilla, chocolate or strawberry",
+                  "desc": "Ask your server for today's flavours",
                   "price": "£5"
                 }
               ]
